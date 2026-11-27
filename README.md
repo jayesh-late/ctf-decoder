@@ -38,5 +38,5 @@ A lightweight, zero-dependency Python command-line utility built to speed up dec
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/jayesh-late/](https://github.com/jayesh-late/)<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/jayesh-late/ctf-decoder.git
+cd ctf-decoder
