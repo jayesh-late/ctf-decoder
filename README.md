@@ -30,7 +30,7 @@ A lightweight, zero-dependency Python command-line utility built to speed up dec
 ## 🛠️ Tech Stack & Requirements
 
 * **Language:** Python 3.x
-* **Dependencies:** None (uses only Python's standard library: `codecs`, `base64`, `binascii`, `urllib.parse`, and `hashlib`)
+* **Dependencies:** None (uses only Python's standard library : `codecs`, `base64`, `binascii`, `urllib.parse`, and `hashlib`)
 
 ---
 
